@@ -1,0 +1,15 @@
+[project]
+name = "icedit-comfyui-official-offline"
+description = "Offline-ready, memory-guarded repackaging of ICEdit-ComfyUI-official with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.0.2"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/icedit-comfyui-official-offline"
+Upstream = "https://github.com/hayd-zju/ICEdit-ComfyUI-official"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ICEdit-ComfyUI-official (Offline)"
+Icon = ""
